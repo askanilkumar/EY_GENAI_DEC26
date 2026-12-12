@@ -143,7 +143,7 @@ def save_report(rows, avg, name):
 
 def basic(express=False):
     user = load_student().get("student_id", "unknown")
-    print(f"\nLangfuse: {'ON ✅ — traces and scores go to the trainer’s Langfuse project' if lf_on() else 'off (no keys) — scores are local only'}")
+    print(f"\nLangfuse: {'ON ✅ — traces and scores go to YOUR Langfuse project (the keys in ~/labs/.env)' if lf_on() else 'off (no keys) — scores are local only'}")
     cases = GOLDEN + [dict(c, id=c.get("id", f"MY{i + 1}")) for i, c in enumerate(MY_GOLDEN) if c.get("q")]
     print(f"\nT1 · Run the golden set ({len(cases)} questions) through the 3-agent analyzer, score each answer")
     rows = run_eval(cases, "v1", user)
@@ -155,7 +155,7 @@ def basic(express=False):
     if weak:
         print(f"   ➜ Weak: {weak}. Read their answers. A missing ratio (like interest coverage) is a capstone TODO — evals found it.")
     sent = sum(r["sent"] for r in rows)
-    print(f"\nT3 · Langfuse: {sent} scores sent." if lf_on() else "\nT3 · Langfuse is off: ask the trainer to show the shared dashboard.")
+    print(f"\nT3 · Langfuse: {sent} scores sent." if lf_on() else "\nT3 · Langfuse is off: watch the trainer’s screen, or add your keys (see the Level 5 setup box).")
     mine = [r for r in rows if r["id"].startswith("MY")]
     checks = {"✏️ You added your own golden question": express or bool(mine),
               f"Golden set ran ({len(rows)} questions, need 9)": len(rows) >= (8 if express else 9),
