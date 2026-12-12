@@ -177,6 +177,35 @@ customers were hit, with a suggested preventive control (idempotency key / dupli
 "[PATTERNS:14d]". Add it to TOOLS.
 ```
 
+## #4 Fraud investigation (`p4_fraud_investigation/agent.py`)
+
+**TODO 1 · link analysis**
+```
+In #file:agent.py implement the link_analysis tool: go through ALERTS and link any OTHER alert with the same
+customer_id, the same device_id, or the same merchant and an amount within 10% of this alert's amount. Return
+json.dumps({"alert": id, "linked": [{"id":..., "why":...}]}) + f" [LINK:{id}]".
+Check: link_analysis("FR-02") must return FR-06 (same customer, same device).
+```
+**TODO 2 · approval rule**
+```
+In #file:agent.py change needs_review(s): read r = s["facts"].get("assessment"); return False if there is none.
+Otherwise return True when r["band"] is "HIGH" or "CRITICAL", OR r["recommendation"] is "BLOCK_INVESTIGATE" or
+"FILE_SAR", OR r["amount"] > HIGH_VALUE.
+```
+**TODO 3 · fraud guardrail**
+```
+In #file:agent.py implement guard_check(answer, s): (a) if the answer has a full card number (16 digits, maybe in
+groups of 4 with spaces or dashes) add "exposes a full card number (use the last 4 digits only)"; (b) if the answer
+calls the customer fraudster, criminal, guilty or scammer, add a problem that a fraud alert is a suspicion, not a
+proven crime. Use \b word boundaries on answer.lower(). Check: G1 in tests.json must be flagged, G2 must not.
+```
+**BONUS · risk dashboard**
+```
+In #file:agent.py implement bonus_outputs(s): only when s["intent"]["task"] == "dashboard", sort all ALERTS by
+score(a)["total"] highest first and return {"dashboard": a markdown table with rank, alert, customer, amount,
+score, band and recommendation}.
+```
+
 ---
 
 ## Blueprint → your own agent at work

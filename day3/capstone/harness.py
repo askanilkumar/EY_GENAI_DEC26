@@ -16,7 +16,7 @@ if str(CAP) not in sys.path:
 from kitbase import ROOT  # noqa: E402,F401  (sets sys.path for _shared / agentkit)
 from agentkit.runner import run_graph  # noqa: E402
 
-KITS = {"p1": "p1_invoice_recon", "p2": "p2_fin_statements", "p3": "p3_credit_risk", "p9": "p9_payment_disputes"}
+KITS = {"p1": "p1_invoice_recon", "p2": "p2_fin_statements", "p3": "p3_credit_risk", "p4": "p4_fraud_investigation", "p9": "p9_payment_disputes"}
 DOC_SECTIONS = ["1. Problem and user", "2. Architecture", "3. Integration points and design decisions", "4. How to run",
                 "5. Agentic depth", "6. Enterprise readiness", "7. Governance and evaluation", "8. Limitations and next steps"]
 

@@ -1627,7 +1627,8 @@ W.capkits=flipWidget("🧰 Pick your kit","Tap the one you chose. Each kit runs 
   ["#1 Invoice reconciliation","p1_invoice_recon","Three-way match, duplicates, double payment. TODO: duplicates · every exception to the AP manager · never “ready to pay” with an exception. Bonus: vendor email."],
   ["#3 Credit risk","p3_credit_risk","Explainable points model. TODO: what-if · grade C / above 10 lakh to an officer · fair-lending guard. Bonus: applicant letter."],
   ["#9 Payment disputes","p9_payment_disputes","UPI / card / ATM / wire cases. TODO: SLA compensation · high-risk to senior ops · customer message guard. Bonus: recurring patterns."],
-  ["#4 Fraud · #6 RM copilot · other ideas","blueprint/","No ready kit for these yet: start from <code>day3/capstone/blueprint/</code> and fill <b>AGENT_CANVAS.md</b> first (the canvas card below), then use the prompt pack. If the trainer adds a ready kit for #4 or #6, he will tell you."]],1);
+  ["#4 Fraud investigation","p4_fraud_investigation","Alert scoring (explainable points), link related alerts, SAR summary. TODO: link analysis · high-risk to a senior investigator · no full card number / no accusation. Bonus: risk dashboard."],
+  ["#6 RM copilot · other ideas","blueprint/","No ready kit for these yet: start from <code>day3/capstone/blueprint/</code> and fill <b>AGENT_CANVAS.md</b> first (the canvas card below), then use the prompt pack. If the trainer adds a ready kit for #4 or #6, he will tell you."]],1);
 W.cappattern=stepWidget("🧭 The 7-node pattern (every kit, and your next agent at work)","Follow one request through the graph.",[
   ["understand","LLM → a validated Intent (in scope? which company / case / applicant? which task?). Injection is blocked first, PII masked."],
   ["refuse","Out of scope or unsafe → a polite refusal. END."],

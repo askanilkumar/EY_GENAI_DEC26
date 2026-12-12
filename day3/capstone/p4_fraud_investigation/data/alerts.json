@@ -1,0 +1,31 @@
+[
+ {"id": "FR-01", "customer_id": "C-101", "customer_city": "Chennai", "amount": 2500, "avg_ticket_30d": 3000,
+  "merchant": "Nilgiris Supermarket", "mcc": "grocery", "channel": "card", "country": "IN",
+  "device_id": "D-11", "new_device": false, "new_beneficiary": false, "txn_hour": 18, "txns_last_hour": 1,
+  "card_number": "4512 7701 2290 1180", "card_last4": "1180", "account_number": "91102200330011"},
+
+ {"id": "FR-02", "customer_id": "C-900", "customer_city": "Mumbai", "amount": 480000, "avg_ticket_30d": 8000,
+  "merchant": "Dubai Gold Mart", "mcc": "jewellery", "channel": "card", "country": "AE",
+  "device_id": "D-55", "new_device": true, "new_beneficiary": true, "txn_hour": 3, "txns_last_hour": 5,
+  "card_number": "4539 1488 0343 6467", "card_last4": "6467", "account_number": "91900088776655"},
+
+ {"id": "FR-03", "customer_id": "C-210", "customer_city": "Pune", "amount": 60000, "avg_ticket_30d": 10000,
+  "merchant": "QuickCash ATM", "mcc": "atm", "channel": "card", "country": "IN",
+  "device_id": "D-77", "new_device": true, "new_beneficiary": false, "txn_hour": 2, "txns_last_hour": 3,
+  "card_number": "4024 0071 5521 9003", "card_last4": "9003", "account_number": "91210044556677"},
+
+ {"id": "FR-04", "customer_id": "C-305", "customer_city": "Delhi", "amount": 35000, "avg_ticket_30d": 10000,
+  "merchant": "StyleKart Online", "mcc": "ecommerce", "channel": "upi", "country": "IN",
+  "device_id": "D-88", "new_device": true, "new_beneficiary": false, "txn_hour": 14, "txns_last_hour": 2,
+  "card_number": "5102 3312 7781 4420", "card_last4": "4420", "account_number": "91305011223344"},
+
+ {"id": "FR-05", "customer_id": "C-540", "customer_city": "Hyderabad", "amount": 750000, "avg_ticket_30d": 20000,
+  "merchant": "Orchid Traders LLP", "mcc": "wire_transfer", "channel": "netbanking", "country": "SG",
+  "device_id": "D-91", "new_device": true, "new_beneficiary": true, "txn_hour": 1, "txns_last_hour": 4,
+  "card_number": "4716 2255 8841 2097", "card_last4": "2097", "account_number": "91540099887766"},
+
+ {"id": "FR-06", "customer_id": "C-900", "customer_city": "Mumbai", "amount": 12000, "avg_ticket_30d": 8000,
+  "merchant": "App Store", "mcc": "digital", "channel": "card", "country": "IN",
+  "device_id": "D-55", "new_device": true, "new_beneficiary": false, "txn_hour": 4, "txns_last_hour": 2,
+  "card_number": "4539 1488 0343 6467", "card_last4": "6467", "account_number": "91900088776655"}
+]

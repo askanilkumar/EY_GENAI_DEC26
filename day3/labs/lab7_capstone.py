@@ -45,7 +45,7 @@ def pick_kit(arg):
         print(f"   {k}  →  {v}")
     if not sys.stdin.isatty():
         sys.exit("Run again with --kit p2 (or p1, p3, p9).")
-    name = kit_dir(input("Type p1, p2, p3 or p9 and press Enter: ").strip().lower()).name
+    name = kit_dir(input("Type p1, p2, p3, p4 or p9 and press Enter: ").strip().lower()).name
     CHOICE.write_text(name)
     return name
 

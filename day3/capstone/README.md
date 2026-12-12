@@ -9,6 +9,7 @@ tests, and present it.
 | p2 | #2 Conversational Financial Statement Analyzer — **3 agents**: supervisor + numbers analyst + notes reader (+ writer) | `p2_fin_statements/` |
 | p1 | #1 Intelligent Invoice & Expense Reconciliation Agent | `p1_invoice_recon/` |
 | p3 | #3 AI Credit Risk & Loan Underwriting Assistant | `p3_credit_risk/` |
+| p4 | #4 Fraud Detection & Investigation Assistant — alert scoring, link analysis, SAR summary | `p4_fraud_investigation/` |
 | p9 | #9 Payments Exception, Dispute & Chargeback Resolution Agent | `p9_payment_disputes/` |
 | own | Another problem? Copy `blueprint/` (fill `AGENT_CANVAS.md` first) | `my_project/` |
 
