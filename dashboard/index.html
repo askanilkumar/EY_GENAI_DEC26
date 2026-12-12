@@ -87,8 +87,8 @@ const $=s=>document.querySelector(s);
 let LV=["L0","L1","L2","L3","L4","L5"];
 const DAYNAMES={1:["Boarding","Mechanics","Structured","Guardrails","Search","Case study"],
   2:["Day 2 check","LangChain","Vector DBs","RAG","RAG eval","Case study","Mini project"],
-  3:["Check","Level 1","Level 2","Level 3","Level 4","Case study"]};
-const REPO="askanilkumar/EY_GENAI_DEC26", DATES={"2026-12-05":1,"2026-12-06":2,"2026-12-12":3};
+  3:["Recap + check","Agents","LangGraph","Multi-agent","Production","Evals","Deploy","Capstone"]};
+const REPO="askanilkumar/EY_GENAI_DEC26", DATES={"2026-12-05":1,"2026-12-06":2,"2026-12-12":3,"2026-12-13":3};
 let NAMES=DAYNAMES[1], MANUAL=false;  // MANUAL: a file was loaded by hand → stop auto-refresh
 const VMS=Array.from({length:30},(_,i)=>"hgenai"+String(i+1).padStart(2,"0"));
 const qs=new URLSearchParams(location.search), DEMO=qs.has("demo");

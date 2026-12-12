@@ -1,0 +1,58 @@
+[
+ {
+  "txn_id": "CRD-55101",
+  "customer": "C202",
+  "merchant": "ShopKart Online",
+  "amount": 4999,
+  "time": "2026-12-09T19:02:11"
+ },
+ {
+  "txn_id": "CRD-55102",
+  "customer": "C202",
+  "merchant": "ShopKart Online",
+  "amount": 4999,
+  "time": "2026-12-09T19:02:51"
+ },
+ {
+  "txn_id": "CRD-56230",
+  "customer": "C311",
+  "merchant": "ShopKart Online",
+  "amount": 1299,
+  "time": "2026-12-05T10:14:02"
+ },
+ {
+  "txn_id": "CRD-56231",
+  "customer": "C311",
+  "merchant": "ShopKart Online",
+  "amount": 1299,
+  "time": "2026-12-05T10:14:30"
+ },
+ {
+  "txn_id": "CRD-57410",
+  "customer": "C412",
+  "merchant": "ShopKart Online",
+  "amount": 749,
+  "time": "2026-12-07T21:40:00"
+ },
+ {
+  "txn_id": "CRD-57411",
+  "customer": "C412",
+  "merchant": "ShopKart Online",
+  "amount": 749,
+  "time": "2026-12-07T21:40:45"
+ },
+ {
+  "txn_id": "UPI-77812",
+  "customer": "C201",
+  "merchant": "Fresh Mart",
+  "amount": 3200,
+  "time": "2026-12-09T11:20:00"
+ },
+ {
+  "txn_id": "CRD-60231",
+  "customer": "C206",
+  "merchant": "TravelNow",
+  "amount": 2100,
+  "time": "2026-11-28T09:00:00"
+ }
+]

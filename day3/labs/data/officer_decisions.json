@@ -1,0 +1,22 @@
+{
+ "A-103": {
+  "approved": true,
+  "by": "Loan officer K. Das",
+  "note": "Stable hospital job for 6 years; credit score just below 700."
+ },
+ "A-104": {
+  "approved": true,
+  "by": "Credit manager S. Pillai",
+  "note": "High value but strong income and score 805."
+ },
+ "A-105": {
+  "approved": false,
+  "by": "Loan officer K. Das",
+  "note": "FOIR above 50% after the new EMI; suggest a smaller amount."
+ },
+ "A-106": {
+  "approved": true,
+  "by": "Loan officer K. Das",
+  "note": "OK once KYC is updated."
+ }
+}

@@ -1,0 +1,9 @@
+openai>=1.99
+python-dotenv>=1.0
+pydantic>=2.6
+langchain>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+fastapi>=0.110
+uvicorn>=0.29
+langfuse>=3.0

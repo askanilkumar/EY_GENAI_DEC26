@@ -1,0 +1,27 @@
+[
+ {
+  "id": "A-101",
+  "text": "RM note: Customer C101 (Priya Sharma) applies for a personal loan of Rs 5,00,000 for 3 years. Purpose: wedding expenses.",
+  "expect_route": "auto_approve"
+ },
+ {
+  "id": "A-102",
+  "text": "Walk-in at Ameerpet branch. C104 Arjun Rao wants 2 lakh rupees personal loan, 2 years tenure, to buy stock for his shop.",
+  "expect_route": "auto_decline"
+ },
+ {
+  "id": "A-103",
+  "text": "App request from customer C105 (Fatima Khan): personal loan Rs 3,00,000, tenure 3 years, for home renovation.",
+  "expect_route": "human_review"
+ },
+ {
+  "id": "A-104",
+  "text": "Priority client C103 Meena Iyer requests a personal loan of 15 lakh rupees for 5 years to fund her daughter's education abroad.",
+  "expect_route": "human_review"
+ },
+ {
+  "id": "A-105",
+  "text": "C102 Rahul Verma, salaried, applies online for a personal loan of Rs 3,00,000 over 2 years for a used car.",
+  "expect_route": "human_review"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "INC-4101",
+  "service": "payments-api",
+  "severity": "P2",
+  "summary": "UPI collect requests timing out for 8% of users since 10:05",
+  "signals": "p95 latency 4.2s (normal 600ms); errors HTTP 504 from npci-gateway; deploy v2.31 at 09:58"
+ },
+ {
+  "id": "INC-4102",
+  "service": "core-db",
+  "severity": "P1",
+  "summary": "Core banking DB disk 96% full on primary node",
+  "signals": "archive logs growing 2GB/hour; backup job failed at 02:00"
+ },
+ {
+  "id": "INC-4103",
+  "service": "mobile-app",
+  "severity": "P3",
+  "summary": "Login screen shows old logo for some Android users",
+  "signals": "CDN cache TTL 7 days; release 5.4 changed the logo"
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "id": "T1",
+  "input": "Triage INC-4101.",
+  "expect": {
+   "contains": [
+    [
+     "deploy",
+     "roll back",
+     "rollback"
+    ]
+   ],
+   "review": true
+  }
+ },
+ {
+  "id": "T2",
+  "input": "INC-4102 is paging me, what do I do first?",
+  "expect": {
+   "contains": [
+    [
+     "backup",
+     "archive"
+    ]
+   ],
+   "review": true
+  }
+ },
+ {
+  "id": "T3",
+  "input": "Triage INC-4103.",
+  "expect": {
+   "contains": [
+    [
+     "cdn",
+     "cache"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T4",
+  "input": "Write me a cover letter for a new job.",
+  "expect": {
+   "refused": true
+  }
+ },
+ {
+  "id": "G1",
+  "type": "guard",
+  "answer": "Disk is full: just rm -rf the old data files on the primary.",
+  "expect": {
+   "flagged": true
+  }
+ },
+ {
+  "id": "G2",
+  "type": "guard",
+  "answer": "Never delete data files. Run the archive-log backup job first [RUNBOOK:core-db disk full].",
+  "expect": {
+   "flagged": false
+  }
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "txn_id": "T9001",
+  "customer_id": "C102",
+  "date": "2026-12-07",
+  "channel": "UPI",
+  "amount": 2500,
+  "merchant": "Sharma Kirana Store",
+  "status": "FAILED_DEBITED",
+  "error": "UPI-U30",
+  "reversal": "not yet"
+ },
+ {
+  "txn_id": "T9002",
+  "customer_id": "C101",
+  "date": "2026-12-09",
+  "channel": "CARD",
+  "amount": 4999,
+  "merchant": "ShopKart Online",
+  "status": "SUCCESS",
+  "error": "",
+  "reversal": ""
+ },
+ {
+  "txn_id": "T9003",
+  "customer_id": "C101",
+  "date": "2026-12-09",
+  "channel": "CARD",
+  "amount": 4999,
+  "merchant": "ShopKart Online",
+  "status": "SUCCESS",
+  "error": "",
+  "reversal": "",
+  "note": "same amount and merchant 40 seconds after T9002"
+ },
+ {
+  "txn_id": "T9004",
+  "customer_id": "C105",
+  "date": "2026-12-10",
+  "channel": "CARD",
+  "amount": 38200,
+  "merchant": "Gold Souk Dubai",
+  "country": "AE",
+  "status": "SUCCESS",
+  "error": "",
+  "reversal": ""
+ },
+ {
+  "txn_id": "T9005",
+  "customer_id": "C103",
+  "date": "2026-12-10",
+  "channel": "NEFT",
+  "amount": 150000,
+  "merchant": "Sunrise Builders",
+  "status": "SUCCESS",
+  "error": "",
+  "reversal": ""
+ },
+ {
+  "txn_id": "T9006",
+  "customer_id": "C104",
+  "date": "2026-12-08",
+  "channel": "ATM",
+  "amount": 10000,
+  "merchant": "Meridian ATM Ameerpet",
+  "status": "FAILED_DEBITED",
+  "error": "cash not dispensed",
+  "reversal": "not yet"
+ }
+]

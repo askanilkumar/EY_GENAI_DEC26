@@ -25,8 +25,14 @@ LABS = {
         "day2/labs/lab2_vector_db.py",
         "day2/labs/lab3_rag.py",
         "day2/labs/lab4_rag_eval.py"],
+    3: ["day3/labs/lab0_day3_check.py",
+        "day3/labs/lab1_agent.py",
+        "day3/labs/lab2_langgraph.py",
+        "day3/labs/lab3_multi_agent.py",
+        "day3/labs/lab4_production.py",
+        "day3/labs/lab5_evals.py"],
 }
-DATES = {"2026-12-05": 1, "2026-12-06": 2, "2026-12-12": 3}
+DATES = {"2026-12-05": 1, "2026-12-06": 2, "2026-12-12": 3, "2026-12-13": 3}
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--day", type=int)

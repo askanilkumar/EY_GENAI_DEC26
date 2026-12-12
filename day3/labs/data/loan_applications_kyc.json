@@ -1,0 +1,7 @@
+[
+ {
+  "id": "A-106",
+  "text": "C106 Vikram Singh applies for a personal loan of Rs 4,00,000 for 3 years for medical expenses of his father.",
+  "expect_decision": "KYC_PENDING"
+ }
+]

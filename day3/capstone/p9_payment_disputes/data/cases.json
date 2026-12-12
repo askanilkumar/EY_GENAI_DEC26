@@ -1,0 +1,86 @@
+[
+ {
+  "case_id": "D-301",
+  "customer": "C201 Lakshmi Menon",
+  "channel": "UPI",
+  "amount": 3200,
+  "txn_id": "UPI-77812",
+  "merchant": "Fresh Mart",
+  "txn_date": "2026-12-09",
+  "status": "FAILED_DEBITED",
+  "error": "U30",
+  "description": "UPI payment failed with U30 but money was debited and has not come back."
+ },
+ {
+  "case_id": "D-302",
+  "customer": "C202 Arvind Kumar",
+  "channel": "CARD",
+  "amount": 4999,
+  "txn_id": "CRD-55102",
+  "merchant": "ShopKart Online",
+  "txn_date": "2026-12-09",
+  "status": "SUCCESS",
+  "error": "",
+  "description": "Charged twice for one ShopKart order."
+ },
+ {
+  "case_id": "D-303",
+  "customer": "C203 Neha Gupta",
+  "channel": "CARD",
+  "amount": 18500,
+  "txn_id": "CRD-49920",
+  "merchant": "UrbanStyle Furniture",
+  "txn_date": "2026-10-20",
+  "status": "SUCCESS",
+  "error": "",
+  "description": "Paid for a sofa in October, it was never delivered and the merchant does not reply."
+ },
+ {
+  "case_id": "D-304",
+  "customer": "C204 Imran Ali",
+  "channel": "ATM",
+  "amount": 10000,
+  "txn_id": "ATM-31007",
+  "merchant": "Meridian ATM Ameerpet",
+  "txn_date": "2026-12-08",
+  "status": "FAILED_DEBITED",
+  "error": "cash not dispensed",
+  "description": "ATM did not give cash but the account was debited."
+ },
+ {
+  "case_id": "D-305",
+  "customer": "C205 Horizon Exports Pvt Ltd",
+  "channel": "WIRE",
+  "amount": 750000,
+  "txn_id": "WIR-90015",
+  "merchant": "Shenzhen Parts Co",
+  "txn_date": "2026-12-04",
+  "status": "SENT",
+  "error": "",
+  "description": "Beneficiary bank says the wire of 7,50,000 rupees was not received."
+ },
+ {
+  "case_id": "D-306",
+  "customer": "C206 Divya Rao",
+  "channel": "CARD",
+  "amount": 2100,
+  "txn_id": "CRD-60231",
+  "merchant": "TravelNow",
+  "txn_date": "2026-11-28",
+  "status": "REFUND_PROMISED",
+  "error": "",
+  "description": "Merchant promised a refund for a cancelled ticket 12 days ago, not received."
+ },
+ {
+  "case_id": "D-307",
+  "customer": "C207 Sameer Joshi",
+  "channel": "CARD",
+  "amount": 38200,
+  "txn_id": "CRD-70418",
+  "merchant": "Gold Souk Dubai",
+  "txn_date": "2026-12-10",
+  "status": "SUCCESS",
+  "error": "",
+  "description": "I did not make this card payment in Dubai. I am in Pune."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "grn_id": "GRN-801",
+  "po_id": "PO-501",
+  "qty_received": 1000,
+  "date": "2026-11-20"
+ },
+ {
+  "grn_id": "GRN-802",
+  "po_id": "PO-502",
+  "qty_received": 200,
+  "date": "2026-11-22"
+ },
+ {
+  "grn_id": "GRN-803",
+  "po_id": "PO-503",
+  "qty_received": 90,
+  "date": "2026-11-25"
+ },
+ {
+  "grn_id": "GRN-806",
+  "po_id": "PO-506",
+  "qty_received": 1,
+  "date": "2026-11-28"
+ }
+]

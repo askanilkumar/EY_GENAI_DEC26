@@ -11,3 +11,8 @@ submissions/**/*.json
 day*/labs/.chroma/
 day*/labs/.runs/
 .streamlit/credentials.toml
+day3/labs/.runs/
+day3/capstone/my_kit.txt
+day3/capstone/*/eval_report.md
+day3/capstone/*/graph.mmd
+day3/labs/.runs_api.log

@@ -1,0 +1,30 @@
+[
+ {
+  "po_id": "PO-501",
+  "vendor": "Acme Packaging Pvt Ltd",
+  "item": "Corrugated boxes",
+  "qty": 1000,
+  "unit_price": 12.0
+ },
+ {
+  "po_id": "PO-502",
+  "vendor": "Bharat Chemicals Ltd",
+  "item": "Cleaning solvent (litre)",
+  "qty": 200,
+  "unit_price": 430.0
+ },
+ {
+  "po_id": "PO-503",
+  "vendor": "Coastal Steel Traders",
+  "item": "Steel brackets",
+  "qty": 100,
+  "unit_price": 2150.0
+ },
+ {
+  "po_id": "PO-506",
+  "vendor": "Everest IT Services",
+  "item": "Annual network support",
+  "qty": 1,
+  "unit_price": 85000.0
+ }
+]

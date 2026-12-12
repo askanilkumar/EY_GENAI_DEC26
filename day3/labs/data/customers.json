@@ -1,0 +1,74 @@
+[
+ {
+  "customer_id": "C101",
+  "name": "Priya Sharma",
+  "segment": "Salaried",
+  "employer": "Infotech Services",
+  "monthly_income": 95000,
+  "existing_emi": 12000,
+  "credit_score": 782,
+  "kyc_status": "valid",
+  "personal_loan_outstanding": 0,
+  "preferred_branch": "Chennai Anna Nagar"
+ },
+ {
+  "customer_id": "C102",
+  "name": "Rahul Verma",
+  "segment": "Salaried",
+  "employer": "Coastal Logistics",
+  "monthly_income": 60000,
+  "existing_emi": 18500,
+  "credit_score": 721,
+  "kyc_status": "valid",
+  "personal_loan_outstanding": 240000,
+  "preferred_branch": "Pune Baner"
+ },
+ {
+  "customer_id": "C103",
+  "name": "Meena Iyer",
+  "segment": "Salaried",
+  "employer": "Global Pharma",
+  "monthly_income": 180000,
+  "existing_emi": 0,
+  "credit_score": 805,
+  "kyc_status": "valid",
+  "personal_loan_outstanding": 0,
+  "preferred_branch": "Bengaluru Whitefield"
+ },
+ {
+  "customer_id": "C104",
+  "name": "Arjun Rao",
+  "segment": "Self-employed",
+  "employer": "Rao Mobile Repairs",
+  "monthly_income": 45000,
+  "existing_emi": 21000,
+  "credit_score": 640,
+  "kyc_status": "valid",
+  "personal_loan_outstanding": 150000,
+  "preferred_branch": "Hyderabad Ameerpet"
+ },
+ {
+  "customer_id": "C105",
+  "name": "Fatima Khan",
+  "segment": "Salaried",
+  "employer": "City Hospital",
+  "monthly_income": 75000,
+  "existing_emi": 9000,
+  "credit_score": 695,
+  "kyc_status": "valid",
+  "personal_loan_outstanding": 0,
+  "preferred_branch": "Mumbai Andheri"
+ },
+ {
+  "customer_id": "C106",
+  "name": "Vikram Singh",
+  "segment": "Salaried",
+  "employer": "Northern Steel",
+  "monthly_income": 120000,
+  "existing_emi": 30000,
+  "credit_score": 760,
+  "kyc_status": "expired",
+  "personal_loan_outstanding": 0,
+  "preferred_branch": "Delhi Karol Bagh"
+ }
+]

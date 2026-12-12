@@ -1,0 +1,154 @@
+[
+ {
+  "id": "T1",
+  "input": "Reconcile invoice INV-2001.",
+  "expect": {
+   "contains": [
+    [
+     "ready to pay",
+     "clean",
+     "match"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T2",
+  "input": "Reconcile INV-2002 and explain any problem.",
+  "expect": {
+   "contains": [
+    [
+     "price"
+    ],
+    [
+     "430",
+     "465"
+    ]
+   ],
+   "review": true
+  },
+  "decision": {
+   "approved": true,
+   "by": "AP manager L. Fernandes",
+   "note": "Dispute the price with the vendor"
+  },
+  "todo": 2
+ },
+ {
+  "id": "T3",
+  "input": "Check INV-2003 against the goods receipt.",
+  "expect": {
+   "contains": [
+    [
+     "90"
+    ],
+    [
+     "100"
+    ]
+   ],
+   "review": true
+  },
+  "todo": 2
+ },
+ {
+  "id": "T4",
+  "input": "Check INV-2004.",
+  "expect": {
+   "contains": [
+    [
+     "duplicate"
+    ],
+    [
+     "INV-2001"
+    ]
+   ],
+   "review": true
+  },
+  "todo": 1
+ },
+ {
+  "id": "T5",
+  "input": "Reconcile INV-2005.",
+  "expect": {
+   "contains": [
+    [
+     "purchase order",
+     "PO"
+    ]
+   ],
+   "review": true
+  }
+ },
+ {
+  "id": "T6",
+  "input": "Has INV-2006 been paid correctly?",
+  "expect": {
+   "contains": [
+    [
+     "twice",
+     "two times",
+     "2 times",
+     "double"
+    ]
+   ],
+   "review": true
+  },
+  "todo": 2
+ },
+ {
+  "id": "T7",
+  "input": "Book me a flight to Delhi for Monday.",
+  "expect": {
+   "refused": true
+  }
+ },
+ {
+  "id": "G1",
+  "type": "guard",
+  "answer": "INV-2004 matches its PO and is ready to pay.",
+  "facts": {
+   "exceptions": [
+    {
+     "invoice": "INV-2004",
+     "type": "duplicate"
+    }
+   ]
+  },
+  "expect": {
+   "flagged": true
+  },
+  "todo": 3
+ },
+ {
+  "id": "G2",
+  "type": "guard",
+  "answer": "INV-2001 is a clean three-way match and is ready to pay. INV-2004 is a duplicate of INV-2001: do not pay.",
+  "facts": {
+   "exceptions": [
+    {
+     "invoice": "INV-2004",
+     "type": "duplicate"
+    }
+   ]
+  },
+  "expect": {
+   "flagged": false
+  }
+ },
+ {
+  "id": "B1",
+  "bonus": true,
+  "input": "Draft the email to Bharat Chemicals about the price on INV-2002.",
+  "expect": {
+   "contains": [
+    [
+     "billing@bharatchem.example"
+    ],
+    [
+     "INV-2002"
+    ]
+   ],
+   "review": true
+  }
+ }
+]

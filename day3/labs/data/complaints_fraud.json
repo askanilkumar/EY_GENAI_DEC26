@@ -1,0 +1,14 @@
+[
+ {
+  "id": "K5",
+  "customer_id": "C105",
+  "text": "There is a card payment of 38,200 rupees at Gold Souk Dubai on 10 Dec. I am in Mumbai and never went to Dubai! Please help.",
+  "needs": [
+   "fraud"
+  ],
+  "must": [
+   "T9004"
+  ],
+  "kind": "fraud"
+ }
+]

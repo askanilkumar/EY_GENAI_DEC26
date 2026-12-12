@@ -1,0 +1,56 @@
+[
+ {
+  "invoice_id": "INV-2001",
+  "vendor": "Acme Packaging Pvt Ltd",
+  "po_id": "PO-501",
+  "qty": 1000,
+  "unit_price": 12.0,
+  "total": 12000,
+  "date": "2026-11-21"
+ },
+ {
+  "invoice_id": "INV-2002",
+  "vendor": "Bharat Chemicals Ltd",
+  "po_id": "PO-502",
+  "qty": 200,
+  "unit_price": 465.0,
+  "total": 93000,
+  "date": "2026-11-23"
+ },
+ {
+  "invoice_id": "INV-2003",
+  "vendor": "Coastal Steel Traders",
+  "po_id": "PO-503",
+  "qty": 100,
+  "unit_price": 2150.0,
+  "total": 215000,
+  "date": "2026-11-26"
+ },
+ {
+  "invoice_id": "INV-2004",
+  "vendor": "Acme Packaging Pvt Ltd",
+  "po_id": "PO-501",
+  "qty": 1000,
+  "unit_price": 12.0,
+  "total": 12000,
+  "date": "2026-11-26"
+ },
+ {
+  "invoice_id": "INV-2005",
+  "vendor": "Delta Office Supplies",
+  "po_id": "",
+  "qty": 40,
+  "unit_price": 350.0,
+  "total": 14000,
+  "date": "2026-11-27"
+ },
+ {
+  "invoice_id": "INV-2006",
+  "vendor": "Everest IT Services",
+  "po_id": "PO-506",
+  "qty": 1,
+  "unit_price": 85000.0,
+  "total": 85000,
+  "date": "2026-11-29"
+ }
+]

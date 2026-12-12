@@ -1,0 +1,30 @@
+# kubectl apply: sed "s/ACRNAME/$ACR/" day3/deploy/k8s.yaml | kubectl apply -f -
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: meridian-analyzer}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: meridian-analyzer}}
+  template:
+    metadata: {labels: {app: meridian-analyzer}}
+    spec:
+      containers:
+      - name: api
+        image: ACRNAME.azurecr.io/meridian-analyzer:v1
+        ports: [{containerPort: 8000}]
+        envFrom: [{secretRef: {name: lab-env}}]          # Azure OpenAI + Langfuse keys (never in the image)
+        env: [{name: APP_VERSION, value: v1}]
+        readinessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 5, periodSeconds: 5}
+        livenessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 20, periodSeconds: 20}
+        resources:
+          requests: {cpu: 250m, memory: 512Mi}
+          limits: {cpu: "1", memory: 1Gi}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: meridian-analyzer}
+spec:
+  type: LoadBalancer
+  sessionAffinity: ClientIP          # a paused approval resumes on the same pod (real prod: PostgresSaver instead)
+  selector: {app: meridian-analyzer}
+  ports: [{port: 80, targetPort: 8000}]

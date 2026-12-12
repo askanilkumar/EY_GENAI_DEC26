@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-11-24",
+  "ref": "INV-2001",
+  "payee": "Acme Packaging Pvt Ltd",
+  "amount": 12000
+ },
+ {
+  "date": "2026-12-01",
+  "ref": "INV-2006",
+  "payee": "Everest IT Services",
+  "amount": 85000
+ },
+ {
+  "date": "2026-12-03",
+  "ref": "INV-2006",
+  "payee": "Everest IT Services",
+  "amount": 85000
+ }
+]
