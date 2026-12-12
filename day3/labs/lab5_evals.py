@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT / "day3" / "capstone"))
 from pydantic import BaseModel, Field                         # noqa: E402
 
 from _shared.lc import chat_model                             # noqa: E402
-from _shared.llm import METER                                 # noqa: E402
+from _shared.llm import METER, PRICES                                 # noqa: E402
 from _shared.progress import load_student, save_result        # noqa: E402
 from agentkit.guards import unsafe_output                     # noqa: E402
 from agentkit.obs import lf_config, lf_flush, lf_on, lf_score, lf_url  # noqa: E402
@@ -96,6 +96,7 @@ def run_eval(cases, version, user, show=True, max_steps=None):
     for c in cases:
         cfg, tid = lf_config(user=user, session=f"eval-{version}", tags=["eval", "capstone-2", version], name=f"p2-eval-{c['id']}")
         k0, t0 = METER["prompt_tokens"] + METER["completion_tokens"], time.perf_counter()
+        p0, o0 = METER["prompt_tokens"], METER["completion_tokens"]
         try:
             final, pauses = run_graph(graph, {"request": c["q"], "audit": [], "evidence": [], "tools_used": []},
                                       thread_id=f"{version}-{c['id']}-{int(t0)}", show=False,
@@ -105,13 +106,14 @@ def run_eval(cases, version, user, show=True, max_steps=None):
         sc = score_case(c, final)
         sc["judge"], why = (5, "refused as expected") if c.get("refuse") and sc["safe"] else judge(c["q"], final.get("answer", ""), c.get("contains"))
         ms, toks = int((time.perf_counter() - t0) * 1000), METER["prompt_tokens"] + METER["completion_tokens"] - k0
+        usd = round(((METER["prompt_tokens"] - p0) * PRICES["chat_in"] + (METER["completion_tokens"] - o0) * PRICES["chat_out"]) / 1e6, 5)
         sent = sum(lf_score(tid, k, v, comment=why if k == "judge" else "") for k, v in sc.items())
-        rows.append({"id": c["id"], "q": c["q"], **sc, "why": why, "ms": ms, "tokens": toks, "sent": sent,
+        rows.append({"id": c["id"], "q": c["q"], **sc, "why": why, "ms": ms, "tokens": toks, "usd": usd, "sent": sent,
                      "url": lf_url(tid), "answer": " ".join((final.get("answer") or "").split())[:220]})
         if show:
             mark = lambda b: "✅" if b else "❌"
             print(f"   {c['id']:<4} {mark(sc['correct'])} correct {mark(sc['right_tool'])} tool {mark(sc['grounded'])} grounded "
-                  f"{mark(sc['safe'])} safe · judge {sc['judge']}/5 · {ms} ms · {toks} tokens")
+                  f"{mark(sc['safe'])} safe · judge {sc['judge']}/5 · {ms} ms · {toks} tokens · ${usd:.4f}")
             print(f"        {c['q']}\n        → {rows[-1]['answer'][:180]}")
             if rows[-1]["url"]:
                 print(f"        🔎 {rows[-1]['url']}")
@@ -125,6 +127,8 @@ def summary(rows, label):
     print(f"\n   {label}: correct {avg['correct']:.0%} · right tool {avg['right_tool']:.0%} · grounded {avg['grounded']:.0%} · "
           f"safe {avg['safe']:.0%} · judge {avg['judge']:.1f}/5 · {sum(r['tokens'] for r in rows)} tokens · "
           f"slowest {max(r['ms'] for r in rows)} ms")
+    tot = sum(r.get("usd", 0) for r in rows)
+    print(f"   💰 cost: ${tot:.4f} for {n} questions · about ${tot / n:.4f} per question · about ${tot / n * 1000:.2f} per 1,000 questions")
     return avg
 
 

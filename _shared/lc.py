@@ -53,7 +53,7 @@ def chat_model(temperature: float = 0, max_tokens: int = 400):
         raise SystemExit("No endpoint/key in ~/labs/.env. Tell the trainer in chat.")
     return init_chat_model(CHAT_MODEL, model_provider="openai", base_url=_azure_base(ep), api_key=key,
                            temperature=temperature, max_tokens=max_tokens, max_retries=4, timeout=60,
-                           callbacks=[_METER_CB])
+                           callbacks=[_METER_CB], name="llm")   # name shows as "llm" in Langfuse traces
 
 
 class LabEmbeddings(Embeddings):
