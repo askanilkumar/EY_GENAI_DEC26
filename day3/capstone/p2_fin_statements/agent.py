@@ -187,10 +187,10 @@ class P2State(KitState, total=False):
 SPECIALIST_RULES = ("\nAfter every figure, copy its source tag from the tool result, like [F:KAVERI:FY26:Revenue], "
                     "[R:KAVERI:FY26:current_ratio] or [N:KAVERI:...]. Use only what the tools return. "
                     "Reply to the supervisor in at most 5 short lines.")
-NUMBERS = create_agent(chat_model(max_tokens=350), tools=NUMBER_TOOLS, system_prompt=(
+NUMBERS_AGENT = create_agent(chat_model(max_tokens=350), tools=NUMBER_TOOLS, system_prompt=(
     "You are the NUMBERS ANALYST in a credit team. Get figures with get_figure, ratios with compute_ratio and "
     "changes over years with trend. Never calculate in your head." + SPECIALIST_RULES))
-NOTES = create_agent(chat_model(max_tokens=350), tools=NOTE_TOOLS, system_prompt=(
+NOTES_AGENT = create_agent(chat_model(max_tokens=350), tools=NOTE_TOOLS, system_prompt=(
     "You are the NOTES READER in a credit team. Read the annual report notes with search_notes: auditor's report, "
     "loan covenants, related party transactions, management discussion. Report risks in plain words." + SPECIALIST_RULES))
 
@@ -198,7 +198,7 @@ TEAM = {  # the supervisor only knows these, by their descriptions
     "numbers": "figures, ratios (current ratio, debt to equity, net margin, interest coverage) and trends from the statements",
     "notes": "the annual report text: auditor's remarks, loan covenants, related parties, management discussion",
 }
-AGENTS = {"numbers": NUMBERS, "notes": NOTES}
+AGENTS = {"numbers": NUMBERS_AGENT, "notes": NOTES_AGENT}
 MAX_STEPS = 3
 
 
