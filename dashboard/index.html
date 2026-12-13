@@ -214,7 +214,9 @@ function applyMode(){
 }
 async function fetchCap(loud){
   const f="class_capstone.json";
-  const urls=[[`https://api.github.com/repos/${REPO}/contents/${f}?ref=data`,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store"}],
+  const urls=[[`class_capstone.json?t=${Date.now()}`,{cache:"no-store"}],
+              [`https://raw.githubusercontent.com/${REPO}/main/dashboard/class_capstone.json?t=${Date.now()}`,{cache:"no-store"}],
+              [`https://api.github.com/repos/${REPO}/contents/${f}?ref=data`,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store"}],
               [`https://raw.githubusercontent.com/${REPO}/data/${f}?t=${Date.now()}`,{cache:"no-store"}]];
   for(const [u,o] of urls){try{const r=await fetch(u,o);if(!r.ok)continue;const j=await r.json();
     if(Array.isArray(j.people)){CAP=j.people;META=j;$("#err").style.display="none";drawCap();return true;}}catch(_){}}

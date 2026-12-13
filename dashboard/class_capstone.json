@@ -1,0 +1,114 @@
+{
+ "mode": "capstone",
+ "published_at": "2026-12-13T20:45:34+05:30",
+ "people": [
+  {
+   "name": "Aswini S",
+   "kit_name": "Invoice Reconciliation",
+   "total": 96,
+   "comment": "A standout invoice-reconciliation agent \u2014 the three-way match and duplicate-payment checks are solid, and the write-up is among the most complete in the group. To push further, run it against a live ERP feed and add a few edge-case tests."
+  },
+  {
+   "name": "Arka Ganguly",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 96,
+   "comment": "Excellent financial-statement analyzer: multi-agent flow, grounded numbers and an approval gate, all passing (10/10), with detailed documentation behind it. A deployment plan and a wider golden set would make it production-ready."
+  },
+  {
+   "name": "Shilpi Sarangi",
+   "kit_name": "Fraud Detection & Investigation",
+   "total": 96,
+   "comment": "The most thoroughly documented project in the cohort \u2014 the fraud alert-scoring and investigation flow is thought through end to end. Connecting a real transaction stream and watching it run at scale is the exciting next move."
+  },
+  {
+   "name": "Amrit Raj",
+   "kit_name": "Invoice Reconciliation",
+   "total": 92,
+   "comment": "A well-built invoice agent with clean rules, tools and a human-approval step, and documentation to match. Wiring in a real data source and a short deployment note would round it off nicely."
+  },
+  {
+   "name": "Archit Yadav",
+   "kit_name": "Invoice Reconciliation",
+   "total": 92,
+   "comment": "Strong, complete invoice-reconciliation work \u2014 the logic is sound and the write-up covers the full picture. A live integration and a couple more trap-case tests are the natural next steps."
+  },
+  {
+   "name": "Thilagavathi Chellappan",
+   "kit_name": "Payment Disputes",
+   "total": 91,
+   "comment": "Real persistence here \u2014 a complete payment-disputes agent (10/10) delivered even while working off a personal machine. The documentation is detailed; deepening the enterprise-readiness section is the one thing left to add."
+  },
+  {
+   "name": "Saral Mittal",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 89,
+   "comment": "A reliable analyzer with every test green and a clear explanation of the design. Expanding the architecture and enterprise notes, and pointing it at real statements, would take it up a level."
+  },
+  {
+   "name": "Sachin Hegde",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 89,
+   "comment": "Solid analyzer with a thorough write-up and a clean passing run (10/10). The next frontier is production \u2014 a live data source and a deployment approach."
+  },
+  {
+   "name": "Manjula Devi",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 87,
+   "comment": "Nice work \u2014 and credit for submitting via a pull request, good engineering hygiene. The agent passes cleanly; a fuller enterprise-readiness and governance section would lift it further."
+  },
+  {
+   "name": "Shilpa Patil",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 87,
+   "comment": "Clearly extra effort went in \u2014 one of the most developed codebases in the batch, with all tests passing. Matching that depth in the architecture write-up would make it shine."
+  },
+  {
+   "name": "Diksha Aggarwal",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 86,
+   "comment": "A clean, working analyzer with all golden tests passing. The code is strong \u2014 growing the documentation around enterprise readiness and governance is the easiest win from here."
+  },
+  {
+   "name": "Valencia Dias",
+   "kit_name": "Invoice Reconciliation",
+   "total": 86,
+   "comment": "A tidy invoice-reconciliation agent that does its job well. Deepening the architecture notes and adding a real data source are the obvious next steps."
+  },
+  {
+   "name": "Shubhang Gupta",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 85,
+   "comment": "Good, complete analyzer with everything passing. Fleshing out the enterprise-readiness and architecture sections would move it to the next band."
+  },
+  {
+   "name": "Shubham Vij",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 84,
+   "comment": "The agent works end to end with all tests green \u2014 the engineering is there. The main opportunity is documentation: a fuller story around the strong code would do it justice."
+  },
+  {
+   "name": "Chandrashekar Kolluri",
+   "kit_name": "Financial Statement Analyzer",
+   "total": 78,
+   "comment": "A complete, working analyzer \u2014 the implementation is all in place. One quick win: run the checker and commit the eval report so the passing cases are on record, then extend the write-up a little."
+  },
+  {
+   "name": "Paras Grover",
+   "kit_name": "Payment Disputes",
+   "total": null,
+   "comment": "Engaged strongly through the labs and reached the capstone. Finishing and pushing the payment-disputes kit is the one step left \u2014 the hard part is already behind you."
+  },
+  {
+   "name": "Shudhanshu Shekhar",
+   "kit_name": "\u2014",
+   "total": null,
+   "comment": "Active throughout the programme. The capstone is the natural finale \u2014 pushing a kit whenever time allows would complete the journey."
+  },
+  {
+   "name": "Swetank Mishra",
+   "kit_name": "RM Copilot",
+   "total": null,
+   "comment": "Stayed engaged to the end and picked the RM-copilot idea. Completing and submitting it is all that remains to round off a strong week."
+  }
+ ]
+}
