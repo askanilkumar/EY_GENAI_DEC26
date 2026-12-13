@@ -127,7 +127,7 @@ async function fetchClass(loud){
 $("#file").onchange=async e=>{
   const rows=[]; let meta={};
   for(const f of e.target.files){try{const d=JSON.parse(await f.text());
-    if(d.mode==="capstone"&&Array.isArray(d.people)){CAP=d.people;MANUAL=true;$("#day").value="capstone";applyMode();return;}
+    if(d.mode==="capstone"&&Array.isArray(d.people)){CAP=d.people;MANUAL=true;$("#day").value="capstone";document.querySelector(".cols").style.display="none";document.querySelector(".tiles").style.display="none";$("#capWrap").style.display="block";$("#pace").parentElement.style.display="none";$("#dayLbl").textContent="Capstone";$("#err").style.display="none";drawCap();return;}
     if(Array.isArray(d.people)){rows.push(...d.people);meta=d;} else if(d.schema==="ey-progress-v2") rows.push(d);}catch(err){showErr("Could not read "+f.name);}}
   if(meta.day){$("#day").value=String(meta.day);}
   MANUAL=true; $("#err").style.display="none"; setRows(rows,meta);
