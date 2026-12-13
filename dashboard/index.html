@@ -50,18 +50,29 @@ tr:hover td{background:var(--panel2)}
 .kitt{font-size:12.5px;color:var(--muted)}
 .fb{color:var(--text);font-size:13.5px;line-height:1.5;max-width:720px}
 #capWrap{display:none}
+.tabs{display:flex;gap:10px;padding:12px 22px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap;position:sticky;top:57px;z-index:4}
+.tabs button{font-size:16px;font-weight:700;padding:10px 26px;border-radius:11px;background:var(--panel2);border:1px solid var(--line);color:var(--muted)}
+.tabs button:hover{color:var(--text);border-color:var(--teal)}
+.tabs button.active{background:linear-gradient(90deg,var(--teal),var(--blue));color:#07101f;border-color:transparent}
+@media(max-width:700px){.tabs button{font-size:14px;padding:9px 16px}}
 </style>
 </head>
 <body>
 <div class="top">
   <h1><small>Live class dashboard</small>EY · GenAI Programme — <span id="dayLbl">Day 1</span></h1>
   <div class="ctl">
-    <label class="small muted">Day <select id="day"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="capstone">🏁 Capstone</option></select></label>
+    <label class="small muted" style="display:none">Day <select id="day"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="capstone">🏁 Capstone</option></select></label>
     <button id="refBtn" title="Load the latest class file from GitHub">🔄 Refresh</button>
     <label class="small muted">Class is at <select id="pace"><option value="0">L0</option><option value="1" selected>L1</option><option value="2">L2</option><option value="3">L3</option><option value="4">L4</option><option value="5">L5</option></select></label>
     <label class="btn-like" style="cursor:pointer;border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-weight:600">📂 Load class file<input type="file" id="file" accept=".json" multiple style="display:none"></label>
     <button id="bigBtn">📺 Projector</button>
   </div>
+</div>
+<div class="tabs" id="tabs">
+  <button data-day="1">Day 1</button>
+  <button data-day="2">Day 2</button>
+  <button data-day="3">Day 3</button>
+  <button data-day="capstone">🏁 Capstone</button>
 </div>
 <div class="wrap">
   <div class="err" id="err"></div>
@@ -112,6 +123,8 @@ $("#bigBtn").onclick=()=>document.body.classList.toggle("big");
 const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Kolkata"});
 $("#day").value=qs.get("day")||DATES[today]||localStorage.getItem("dash_day")||"1";
 $("#day").onchange=()=>{localStorage.setItem("dash_day",$("#day").value);PEOPLE=[];META={};applyMode();};
+function setDayTabs(){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("active",b.dataset.day===$("#day").value));}
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{$("#day").value=b.dataset.day;localStorage.setItem("dash_day",$("#day").value);PEOPLE=[];META={};setDayTabs();applyMode();});
 $("#refBtn").onclick=()=>{MANUAL=false;if(isCap())fetchCap(true);else fetchClass(true);};
 function setRows(rows,meta){LV=(DAYNAMES[+$("#day").value]||DAYNAMES[1]).map((_,i)=>"L"+i);const by={};rows.forEach(r=>{if(r&&r.student_id)by[r.student_id]=r;});PEOPLE=Object.values(by).map(person);META=meta||{};draw();}
 async function fetchClass(loud){
@@ -190,6 +203,7 @@ function draw(){
 let CAP=[];
 function isCap(){return $("#day").value==="capstone";}
 function applyMode(){
+  setDayTabs();
   const cap=isCap();
   document.querySelector(".cols").style.display=cap?"none":"";
   document.querySelector(".tiles").style.display=cap?"none":"";
